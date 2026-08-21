@@ -1,5 +1,5 @@
 <div style="width:100%;">  
-  <img src="https://i.ibb.co/0y8P1695/20260813-184629.jpg"  
+  <img src="https://ibb.co/jvFkYKys"  
        alt="20260813-184629"  
        style="width:100%; height:auto; display:block;">  
 </div>  
