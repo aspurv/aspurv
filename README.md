@@ -1,5 +1,5 @@
 <div style="width:100%;">  
-  <img src="https://i.ibb.co/KjHxgZ2S/q.jpg" alt="q" border="0">
+  <img src="https://i.ibb.co/KjHxgZ2S/q.jpg" alt="q" border="0" style="width:100%; height:auto; display:block;">
 </div>  
 <br>  
 <table>  
