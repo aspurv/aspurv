@@ -1,5 +1,5 @@
-## Hey, I'm Micah 👋
-I'm a web developer, graphic designer, and musician with over 9 years of experience in the tech world.  I hold a Bachelor of Science in Computer Information Systems from [Mississippi College](https://mc.edu/).  Feel free to visit [my website](https://micahlindley.com/) for more information about me and my work!
+## Hola, soy Yasser 👋
+Soy desarrollador de software con especialización en Inteligencia Artificial. Me apasiona construir soluciones tecnológicas e innovar con datos. Soy titulado en Ingeniería de Software con IA. ¡Visita mi [Linkedln](www.linkedin.com/in/alejandroaspur) para conocer más sobre mí y mis proyectos!"
 
 [![](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/micahlt)
 [![](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/10806546/micahlt)
