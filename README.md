@@ -20,11 +20,11 @@
     </td>  
   </tr>  
   <tr>  
-    <td valign="middle">  
-      <br>  
-      <b>Desarrollador de Software (Java & Python/SQL)</b> | Class of 2026<br><br>  
-      I am based in Trivandrum and deeply passionate about building end-to-end web applications. I love bridging the gap between robust, scalable backend architectures and highly interactive, minimalist user interfaces.<br><br>  
-      Currently, I'm focusing my energy on building <b>FileGhost</b> (a privacy-centric file-sharing platform) and <b>Updrop</b> (automation tools). My daily technical playground revolves around <b>React, Python, Django, and Tailwind CSS</b>. Whether it's designing secure RESTful APIs or crafting seamless frontend experiences, I enjoy turning complex problems into elegant web solutions.<br><br>  
-    </td>  
+    <td valign="middle">&nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; <br>&nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; <b>Ingeniero de Software con IA</b> | Class of 2026<br><br>&nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; Soy un ingeniero de software radicado en Lima al que le encanta dar vida a nuevas ideas. Disfruto mucho el proceso de unir la lógica de la programación con soluciones inteligentes y creativas.<br><br>&nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; Hoy en día estoy buscando mi primera oportunidad profesional como <b>Junior Software Engineer</b> para seguir desarrollándome. Me entusiasma cada etapa de la creación de un proyecto y, cuando no estoy en la computadora, me gusta encontrar inspiración relajándome con un buen videojuego, viendo anime o pasando un buen rato con mi perro.<br><br>&nbsp;&nbsp;
+&nbsp; &nbsp; </td>
   </tr>  
 </table>  
