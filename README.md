@@ -1,7 +1,5 @@
 <div style="width:100%;">  
-  <img src="https://ibb.co/jvFkYKys"  
-       alt="20260813-184629"  
-       style="width:100%; height:auto; display:block;">  
+  <img src="https://i.ibb.co/KjHxgZ2S/q.jpg" alt="q" border="0">
 </div>  
 <br>  
 <table>  
