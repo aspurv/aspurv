@@ -20,11 +20,11 @@
     </td>  
   </tr>  
   <tr>  
-    <td valign="middle">&nbsp;&nbsp;
-&nbsp; &nbsp; &nbsp; <br>&nbsp;&nbsp;
-&nbsp; &nbsp; &nbsp; <b>Ingeniero de Software con IA</b> | Class of 2026<br><br>&nbsp;&nbsp;
-&nbsp; &nbsp; &nbsp; Soy un ingeniero de software radicado en Lima al que le encanta dar vida a nuevas ideas. Disfruto mucho el proceso de unir la lógica de la programación con soluciones inteligentes y creativas.<br><br>&nbsp;&nbsp;
-&nbsp; &nbsp; &nbsp; Hoy en día estoy buscando mi primera oportunidad profesional como <b>Junior Software Engineer</b> para seguir desarrollándome. Me entusiasma cada etapa de la creación de un proyecto y, cuando no estoy en la computadora, me gusta encontrar inspiración relajándome con un buen videojuego, viendo anime o pasando un buen rato con mi perro.<br><br>&nbsp;&nbsp;
-&nbsp; &nbsp; </td>
+    <td>
+      <br>
+      <b>Ingeniero de Software con IA</b> | Class of 2026<br>
+      <br>Soy un ingeniero de software radicado en Lima al que le encanta dar vida a nuevas ideas. Disfruto mucho el proceso de unir la lógica de la programación con soluciones inteligentes y creativas.<br>
+      <br>Hoy en día estoy buscando mi primera oportunidad profesional como <b>Junior Software Engineer</b> para seguir desarrollándome. Me entusiasma cada etapa de la creación de un proyecto y, cuando no estoy en la computadora, me gusta encontrar inspiración relajándome con un buen videojuego, viendo anime o pasando un buen rato con mi perro.<br><br>
+</td>
   </tr>  
 </table>  
