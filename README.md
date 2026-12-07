@@ -16,6 +16,3 @@ Soy **Yasser** de Lima, Perú — Ingeniero de Software con IA (Promoción 2026)
 
 ![My Skills](https://skillicons.dev/icons?i=ts,react,astro,js,nodejs,python,git,vercel)
 
-## Contacto
-
-[LinkedIn](https://www.linkedin.com/in/aspuralejandro/) · [Gmail](mailto:aspur.alejandro@gmail.com) · [CV / Resume](https://drive.google.com/file/d/1mLp8aIgmcBOVQ5hJuaL07U-tFxSdt2Y9/view?usp=sharing)
