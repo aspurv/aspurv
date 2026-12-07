@@ -14,7 +14,7 @@ Soy **Yasser** de Lima, Perú — Ingeniero de Software con IA (Promoción 2026)
 
 ## Tecnologías
 
-[![My Skills](https://skillicons.dev/icons?i=ts,react,astro,js,nodejs,python,git,vercel)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,react,astro,js,nodejs,python,git,vercel)]
 
 ## Contacto
 
